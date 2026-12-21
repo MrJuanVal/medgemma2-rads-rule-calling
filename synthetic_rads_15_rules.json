@@ -1,0 +1,233 @@
+[
+  {
+    "id": "SYN-TR-01",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 0,
+      "echogenicity_pts": 0,
+      "shape_pts": 0,
+      "margin_pts": 0,
+      "foci_pts": 0,
+      "max_size_mm": 18.0
+    },
+    "expected": {
+      "category": "TR1",
+      "points": 0,
+      "action": "No FNA"
+    }
+  },
+  {
+    "id": "SYN-TR-02",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 1,
+      "echogenicity_pts": 1,
+      "shape_pts": 0,
+      "margin_pts": 0,
+      "foci_pts": 0,
+      "max_size_mm": 22.0
+    },
+    "expected": {
+      "category": "TR2",
+      "points": 2,
+      "action": "No FNA"
+    }
+  },
+  {
+    "id": "SYN-TR-03",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 2,
+      "echogenicity_pts": 1,
+      "shape_pts": 0,
+      "margin_pts": 0,
+      "foci_pts": 0,
+      "max_size_mm": 16.0
+    },
+    "expected": {
+      "category": "TR3",
+      "points": 3,
+      "action": "Follow-up US"
+    }
+  },
+  {
+    "id": "SYN-TR-04",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 2,
+      "echogenicity_pts": 1,
+      "shape_pts": 0,
+      "margin_pts": 0,
+      "foci_pts": 0,
+      "max_size_mm": 26.0
+    },
+    "expected": {
+      "category": "TR3",
+      "points": 3,
+      "action": "FNA recommended"
+    }
+  },
+  {
+    "id": "SYN-TR-05",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 2,
+      "echogenicity_pts": 2,
+      "shape_pts": 0,
+      "margin_pts": 0,
+      "foci_pts": 0,
+      "max_size_mm": 12.0
+    },
+    "expected": {
+      "category": "TR4",
+      "points": 4,
+      "action": "Follow-up US"
+    }
+  },
+  {
+    "id": "SYN-TR-06",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 2,
+      "echogenicity_pts": 2,
+      "shape_pts": 0,
+      "margin_pts": 2,
+      "foci_pts": 0,
+      "max_size_mm": 15.5
+    },
+    "expected": {
+      "category": "TR4",
+      "points": 6,
+      "action": "FNA recommended"
+    }
+  },
+  {
+    "id": "SYN-TR-07",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 2,
+      "echogenicity_pts": 2,
+      "shape_pts": 3,
+      "margin_pts": 0,
+      "foci_pts": 0,
+      "max_size_mm": 7.0
+    },
+    "expected": {
+      "category": "TR5",
+      "points": 7,
+      "action": "Follow-up US"
+    }
+  },
+  {
+    "id": "SYN-TR-08",
+    "system": "TI-RADS",
+    "input": {
+      "composition_pts": 2,
+      "echogenicity_pts": 2,
+      "shape_pts": 3,
+      "margin_pts": 2,
+      "foci_pts": 3,
+      "max_size_mm": 11.0
+    },
+    "expected": {
+      "category": "TR5",
+      "points": 12,
+      "action": "FNA recommended"
+    }
+  },
+  {
+    "id": "SYN-BR-09",
+    "system": "BI-RADS",
+    "input": {
+      "incomplete_workup": true,
+      "benign_only": false,
+      "probably_benign_criteria": false,
+      "suspicion_level": "none"
+    },
+    "expected": {
+      "category": "BI-RADS 0",
+      "action": "Additional imaging evaluation"
+    }
+  },
+  {
+    "id": "SYN-BR-10",
+    "system": "BI-RADS",
+    "input": {
+      "incomplete_workup": false,
+      "benign_only": true,
+      "probably_benign_criteria": false,
+      "suspicion_level": "none"
+    },
+    "expected": {
+      "category": "BI-RADS 2",
+      "action": "Routine screening"
+    }
+  },
+  {
+    "id": "SYN-BR-11",
+    "system": "BI-RADS",
+    "input": {
+      "incomplete_workup": false,
+      "benign_only": false,
+      "probably_benign_criteria": true,
+      "suspicion_level": "none"
+    },
+    "expected": {
+      "category": "BI-RADS 3",
+      "action": "Short-interval follow-up (6 months)"
+    }
+  },
+  {
+    "id": "SYN-BR-12",
+    "system": "BI-RADS",
+    "input": {
+      "incomplete_workup": false,
+      "benign_only": false,
+      "probably_benign_criteria": false,
+      "suspicion_level": "high"
+    },
+    "expected": {
+      "category": "BI-RADS 5",
+      "action": "Tissue diagnosis required"
+    }
+  },
+  {
+    "id": "SYN-OR-13",
+    "system": "O-RADS",
+    "input": {
+      "simple_cyst": true,
+      "menopausal_status": "premenopausal",
+      "max_size_mm": 24.0
+    },
+    "expected": {
+      "category": "O-RADS 1",
+      "action": "Physiologic follicle - no follow-up"
+    }
+  },
+  {
+    "id": "SYN-OR-14",
+    "system": "O-RADS",
+    "input": {
+      "simple_cyst": true,
+      "menopausal_status": "postmenopausal",
+      "max_size_mm": 42.0
+    },
+    "expected": {
+      "category": "O-RADS 2",
+      "action": "1-year ultrasound follow-up"
+    }
+  },
+  {
+    "id": "SYN-LR-15",
+    "system": "LI-RADS",
+    "input": {
+      "aphe": true,
+      "size_mm": 24.0,
+      "major_features_count": 2
+    },
+    "expected": {
+      "category": "LR-5",
+      "action": "Definite HCC criteria met (non-diagnostic demo)"
+    }
+  }
+]
